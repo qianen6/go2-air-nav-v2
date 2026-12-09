@@ -1,0 +1,8 @@
+{"scene": "empty", "state": "ARRIVED", "time": 16.4, "error": 0.14, "xy": [4.913, 0.11]}
+{"scene": "box", "state": "ARRIVED", "time": 17.0, "error": 0.144, "xy": [4.861, 0.037]}
+{"scene": "left", "state": "ARRIVED", "time": 16.4, "error": 0.132, "xy": [4.868, -0.007]}
+{"scene": "right", "state": "ARRIVED", "time": 16.6, "error": 0.143, "xy": [4.919, 0.118]}
+{"scene": "three", "state": "ARRIVED", "time": 17.4, "error": 0.147, "xy": [4.955, 0.14]}
+{"scene": "sealed", "state": "BLOCKED", "time": 0.0, "error": 5.0, "xy": [0.0, 0.0]}
+{"scene": "occupied", "state": "GOAL_OCCUPIED", "time": 6.0, "error": 2.956, "xy": [2.066, 0.361]}
+{"scene": "interrupted", "state": "WAIT_DATA", "time": 2.0, "error": 4.307, "xy": [0.693, 0.088]}

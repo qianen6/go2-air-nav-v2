@@ -1,0 +1,11 @@
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/nav_v2/
+__pycache__/
+*.py[cod]
+*.npy
+*.npz
+recordings/
+.env*
